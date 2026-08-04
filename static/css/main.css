@@ -1,0 +1,31 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #1f2937;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+}
+
+.button,
+button,
+.link {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    background: #2563eb;
+}
+
+.link {
+    margin-left: 8px;
+    background: #64748b;
+}

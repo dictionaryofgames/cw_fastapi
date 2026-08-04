@@ -1,0 +1,6 @@
+uvicorn main:app --reload
+netstat -ano | findstr :8000(порт)
+taskkill /F /PID 12345(последняя штуковина которая выдалась после поиска)
+
+taskkill /F /IM python.exe убивает все питон процессы
+

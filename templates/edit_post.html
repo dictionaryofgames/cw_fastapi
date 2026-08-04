@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/css/main.css">
+    <link rel="stylesheet" href="/static/css/pusblish_post.css"> <!-- Используем те же стили, что и для создания -->
+</head>
+<body>
+    <main class="card">
+        <h1>Редактирование поста</h1>
+
+        <!-- Форма отправляет POST запрос на адрес обновления конкретного поста -->
+        <form method="post" action="/posts/{{ post.id }}/edit">
+            <label for="title">Заголовок</label>
+            <input id="title" name="title" type="text" maxlength="255" value="{{ post.title }}" required>
+
+            <label for="text">Текст поста</label>
+            <textarea id="text" name="text" required>{{ post.text }}</textarea>
+
+            <label class="checkbox">
+                <input name="is_published" type="checkbox" {% if post.is_published %}checked{% endif %}>
+                Опубликовать сразу
+            </label>
+
+            <button type="submit">Сохранить изменения</button>
+            <a class="link" href="/posts">Отмена</a>
+        </form>
+    </main>
+</body>
+</html>

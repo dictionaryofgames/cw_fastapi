@@ -1,0 +1,35 @@
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+h1 {
+    margin: 0;
+}
+
+.posts {
+    display: grid;
+    gap: 16px;
+}
+
+.post {
+    padding: 20px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.post h2 {
+    margin-top: 0;
+}
+
+.status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 99px;
+    font-size: 14px;
+    color: #166534;
+    background: #dcfce7;
+}
